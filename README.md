@@ -6,7 +6,7 @@ I trade index futures and previously worked as a financial markets analyst at Ma
 
 ### What I’m working on
 
-- **Python** · I’m working through [30 Days of Python](https://github.com/Asabeneh/30-Days-Of-Python). I write my own solutions, then try to find inputs that break them.
+- **Python** · I’m working through [30 Days of Python](https://github.com/isaiah-henry/30-days-of-python). My [position sizing exercise](https://github.com/isaiah-henry/30-days-of-python/blob/main/day_1/day_1_assessment.py) uses floor division to keep a trade within a fixed risk limit. [The tests](https://github.com/isaiah-henry/30-days-of-python/blob/main/tests/test_exercises.py) cover all seven scripts.
 - **AI and automation** · I use AI agents to turn job alerts into a shortlist. One rule I care about is keeping missing information visible. If a listing doesn’t mention a start date, it stays unknown.
 
 ### What I’d like to build next
