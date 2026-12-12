@@ -7,10 +7,10 @@ I trade index futures and previously worked as a financial markets analyst at Ma
 ### What I’m working on
 
 - **Python** · I’m working through [30 Days of Python](https://github.com/isaiah-henry/30-days-of-python). My [position sizing exercise](https://github.com/isaiah-henry/30-days-of-python/blob/main/day_1/day_1_assessment.py) uses floor division to keep a trade within a fixed risk limit. [The tests](https://github.com/isaiah-henry/30-days-of-python/blob/main/tests/test_exercises.py) cover all seven scripts.
-- **AI and automation** · I use AI agents to turn job alerts into a shortlist. One rule I care about is keeping missing information visible. If a listing doesn’t mention a start date, it stays unknown.
+- **AI and automation** · I use AI agents for pretty much any task worth automating, for example, I have an agent that searches multiple job boards and adds them to a spreadsheet with company information and a score out of 100 based on how relevant my CV and other context it knows about me is to the job
 
 ### What I’d like to build next
 
-A Python price alert that tells me when the market crosses a level I’m watching. The interesting part is deciding when to send a second alert. If the price stays above the level for an hour, I only want one notification.
+A fully functional Bitcoin futures charting platform with live data and Orderflow indicators
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/isaiah-henry-4760ba24a/)
