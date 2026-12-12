@@ -2,7 +2,7 @@
 
 I’m an Economics graduate from City, University of London, looking for my first **software engineering role in London**.
 
-I trade index futures and previously worked as a financial markets analyst at Magma, where I presented weekly research on topics like the Ethereum Merge. I’m learning Python to build tools I’d use myself.
+I trade index futures and previously worked as a financial markets analyst at Magma, where I presented weekly research and analysis on the digital asset space to a business audience. I’m learning Python to build tools I’d use myself and add to my tech stack
 
 ### What I’m working on
 
